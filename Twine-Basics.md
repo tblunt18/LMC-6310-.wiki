@@ -16,12 +16,12 @@ Usine Twine online only saves your Twine games in the browser history of the eng
 * Story formats provide basic defaults for how stories are coded in Twine. Harlowe is the default (and simplest) story format for Twine games 
 * Sugarcube 2 is a story format bundled with Twine. It makes changing the appearance of your story more flexible 
 
-# Tutorials: 
+# Tutorials 
 * Getting Started With Twine: https://www.youtube.com/watch?v=g7VYL8xqJnQ
 
 * Making Your Twine 2 Game Look Awesome with CSS (Sugarcube 2): https://www.youtube.com/watch?v=l-8dTwUVT2E&t=10s
 
-## CSS + Style Guides: 
+## CSS + Style Guides 
 * www.w3schools.com/cssref
 * https://www.glorioustrainwrecks.com/node/5163 
 * http://twinery.org/forum/discussion/691
