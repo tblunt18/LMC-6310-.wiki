@@ -1,7 +1,7 @@
 Twine 2 is available to use online and for download at https://twinery.org/
 Usine Twine online only saves your Twine games in the browser history of the engine you use to start the game. It is recommended that you download Twine instead. 
 
-Basics: 
+# Basics 
 * Twine games are published in HTML/CSS/JS
 
 * Stories are organized using "passages". Once a passage is created, you can add a title and source content/code for the passage. 
@@ -12,13 +12,16 @@ Basics:
 
 * Export your games using 'Publish to File' in the Twine editor 
 
-Story Formats:
+## Story Formats:
 * Story formats provide basic defaults for how stories are coded in Twine. Harlowe is the default (and simplest) story format for Twine games 
 * Sugarcube 2 is a story format bundled with Twine. It makes changing the appearance of your story more flexible 
 
-Tutorials that walk through Twine 2 basics: 
-Getting Started With Twine: https://www.youtube.com/watch?v=g7VYL8xqJnQ
+# Tutorials: 
+* Getting Started With Twine: https://www.youtube.com/watch?v=g7VYL8xqJnQ
 
-Making Your Twine 2 Game Look Awesome with CSS (Sugarcube 2): https://www.youtube.com/watch?v=l-8dTwUVT2E&t=10s
+* Making Your Twine 2 Game Look Awesome with CSS (Sugarcube 2): https://www.youtube.com/watch?v=l-8dTwUVT2E&t=10s
 
-CSS Guide: www.w3schools.com/cssref
+## CSS Guides: www.w3schools.com/cssref
+
+# Examples 
+Life Pack Interactive Narrative Game - https://digitalmuse.itch.io/life-pack
