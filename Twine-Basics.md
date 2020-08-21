@@ -21,7 +21,10 @@ Usine Twine online only saves your Twine games in the browser history of the eng
 
 * Making Your Twine 2 Game Look Awesome with CSS (Sugarcube 2): https://www.youtube.com/watch?v=l-8dTwUVT2E&t=10s
 
-## CSS Guides: www.w3schools.com/cssref
+## CSS + Style Guides: 
+* www.w3schools.com/cssref
+* https://www.glorioustrainwrecks.com/node/5163 
+* http://twinery.org/forum/discussion/691
 
 # Examples 
 Life Pack Interactive Narrative Game - https://digitalmuse.itch.io/life-pack
