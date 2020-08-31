@@ -27,9 +27,6 @@ Usine Twine online only saves your Twine games in the browser history of the eng
 * https://www.glorioustrainwrecks.com/node/5163 
 * http://twinery.org/forum/discussion/691
 
-# Examples 
-Life Pack Interactive Narrative Game - https://digitalmuse.itch.io/life-pack
-
 # Variables, Conditionals, and Programming
 Once you've covered the basics, these resources are here to help you take your twine games/narratives a step further. Variables and conditionals can be used in several places within your Twine scripts:
 * you can place conditionals and variables directly into the Passage editor. here, you must use the syntax for whatever Story Format you have chosen to use (in this class, we are encouraging the use of the sugarcube format). 
@@ -42,3 +39,6 @@ Once you've covered the basics, these resources are here to help you take your t
 ## Javascript (JS), variables, conditionals
 * using jquery library: http://codeliberation.org/CLF-slides/Classes_and_Workshops/HTML5_and_JavaScript/2014_Web_Storytelling/1b_Twine_JavaScript.pdf
 * resource on alert handling: https://www.youtube.com/watch?time_continue=94&v=JjRoHAO6nAQ&feature=emb_logo
+
+# Twine Game/Narrative Examples 
+Life Pack Interactive Narrative Game - https://digitalmuse.itch.io/life-pack
