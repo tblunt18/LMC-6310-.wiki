@@ -36,5 +36,9 @@ Once you've covered the basics, these resources are here to help you take your t
 * in the javascript (JS) editor, you can use JS and jquery (a JS library) to control your story in cool ways.
 
 ## Sugarcube, variables, conditionals
-
+* resource on globals: http://twinery.org/questions/61164/how-use-java-script-functions-with-sugarcube-twine-sugarcube
+* arrays in sugarcube: https://www.youtube.com/watch?v=ZmXULJQh5QI
+* creating custom macros in sugarcube: https://twinelab.net/custom-macros-for-sugarcube-2/#/
 ## Javascript (JS), variables, conditionals
+* using jquery library: http://codeliberation.org/CLF-slides/Classes_and_Workshops/HTML5_and_JavaScript/2014_Web_Storytelling/1b_Twine_JavaScript.pdf
+* resource on alert handling: https://www.youtube.com/watch?time_continue=94&v=JjRoHAO6nAQ&feature=emb_logo
