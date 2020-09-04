@@ -42,3 +42,6 @@ Once you've covered the basics, these resources are here to help you take your t
 
 # Twine Game/Narrative Examples 
 Life Pack Interactive Narrative Game - https://digitalmuse.itch.io/life-pack
+A Tale of Crowns - https://cherrypistol.itch.io/a-tale-of-crowns
+A Witchs Word - https://rainbowstarbird.itch.io/a-witchs-word
+Siren for Hire - https://maddymyers.itch.io/siren-for-hire
