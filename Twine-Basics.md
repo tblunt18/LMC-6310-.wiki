@@ -22,10 +22,13 @@ Usine Twine online only saves your Twine games in the browser history of the eng
 * Making Your Twine 2 Game Look Awesome with CSS (Sugarcube 2): https://www.youtube.com/watch?v=l-8dTwUVT2E&t=10s
 
 ## CSS + Style Guides 
+* 7 Things You Didn't Know You Could Do With CSS - https://davidwalsh.name/css-facts
+* 9 cool things you can do with CSS functions - https://www.freelancer.com/articles/web-development/css-tips-and-tricks
 * CSS Colors https://www.w3schools.com/cssref/css_colors.asp
 * www.w3schools.com/cssref
 * https://www.glorioustrainwrecks.com/node/5163 
 * http://twinery.org/forum/discussion/691
+* 10 Awesome CSS3 Tricks - https://www.codementor.io/@codementorteam/10-awesome-css3-tricks-a2kow9z73
 
 # Variables, Conditionals, and Programming
 Once you've covered the basics, these resources are here to help you take your twine games/narratives a step further. Variables and conditionals can be used in several places within your Twine scripts:
