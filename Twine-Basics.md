@@ -47,7 +47,11 @@ JavaScript is a text-based programming language used both on the client-side and
 * resource on alert handling: https://www.youtube.com/watch?time_continue=94&v=JjRoHAO6nAQ&feature=emb_logo
 
 # Twine Game/Narrative Examples 
-Life Pack Interactive Narrative Game - https://digitalmuse.itch.io/life-pack
-A Tale of Crowns - https://cherrypistol.itch.io/a-tale-of-crowns
-A Witchs Word - https://rainbowstarbird.itch.io/a-witchs-word
-Siren for Hire - https://maddymyers.itch.io/siren-for-hire
+* Life Pack Interactive Narrative Game - https://digitalmuse.itch.io/life-pack
+* A Tale of Crowns - https://cherrypistol.itch.io/a-tale-of-crowns
+* A Witchs Word - https://rainbowstarbird.itch.io/a-witchs-word
+* Siren for Hire - https://maddymyers.itch.io/siren-for-hire
+* Unchanging Stories - https://the-planetary-courses.itch.io/unchanging-stories
+* Lua - https://lycanangel.itch.io/lua
+* What the Children Made (downloadable code) - https://oneoffpixel.itch.io/wtcm
+* Levée en Masse: The Wars of the French Revolution, 1789-1802 - https://www.frc.edu/history/levee-en-masse
