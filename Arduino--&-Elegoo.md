@@ -45,19 +45,24 @@ Lab 9 walks through lessons 0-5 of the [starter kit booklet](http://www.myqueens
 
 Details the process of installing and configuring the Arduino IDE for both Windows and Mac OS X. 
 
-**Lesson 1: Adding Libraries and Opening Serial Monitor 
+**Lesson 1: Adding Libraries and Opening Serial Monitor** 
+
 Once you are comfortable with the Arduino software and using the built-in functions, you may want to extend the ability of your Arduino with additional libraries. See the booklet on [installing a library](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=20), then skip to the **Arduino Serial Monitor** section pg 25. 
 
 **Lesson 2: Blink**
+
 In [this lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=29), you will learn how to program your UNO R3 controller board to blink the Arduino's built-in LED, and how to download programs by basic steps. 
 
 To find the starter code, open the Arduino IDE software then click File > Examples > 01.Basics > Blink , then follow along with the lesson that is linked in the paragraph above this one. 
 
 **Lesson 3: LED**
+
 In [this lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=40), you will learn how to change the brightness of an LED by using different values of resistor. 
 
 **Lesson 4: RGB LED** 
+
 This [lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=47) starts with an LED in Red color state, then fades to Green, then Blue, and finally, back to Red (cycling through colors) 
 
 **Lesson 5: Digital Inputs** 
- The [digital inputs lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=56) uses push buttons with digital inputs to turn an LED on and off. Pressing the button will turn the LED on, and pressing the other buttons will turn it off. 
+ 
+The [digital inputs lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=56) uses push buttons with digital inputs to turn an LED on and off. Pressing the button will turn the LED on, and pressing the other buttons will turn it off. 
