@@ -13,13 +13,22 @@ Like the P5.js site, Arduino provides a [Language Reference](https://www.arduino
 #### _the reference page_
 describes the functions needed to work with digital and analog input and output (I/O), time, random numbers, strings and characters, USB functions and more 
 
-** **let's walk through the IDE** **
+** **let's walk through the IDE** ** (follow [Getting Started With Arduino UNO ](https://www.arduino.cc/en/Guide/ArduinoUno) tutorial 
 
 ## Arduino Project Examples  
+* [Arduino Music Instrument](https://youtu.be/YF24gxDccVY)
+* [Arduino UNO Fingerprint Door Lock](https://youtu.be/qXSQJBuejyY)
+* [Arduino Robot Car](https://howtomechatronics.com/tutorials/arduino/arduino-dc-motor-control-tutorial-l298n-pwm-h-bridge/)
+* [Arduino Universal Remote Control ](https://www.hackster.io/ArduinoBasics/grove-ir-universal-remote-project-7ab87f)
+* [Laser Tripwire Alarm ](https://www.hackster.io/SurtrTech/laser-tripwire-alarm-arduino-e8922b)
 
-## Other Tutorials 
+## Video Tutorials 
 * [Getting Started in Electronics #1 Elegoo and Arduino Super Starter Kit](https://www.youtube.com/watch?v=A21eaw4V8_4)
 * [Learn Arduino from scratch to expert using the Elegoo Uno, Tutorials 1,2 and 3](https://www.youtube.com/watch?v=SJ6MAKyyPKA)
+
+## Resources 
+* Arduino provides a [Language Reference](https://www.arduino.cc/reference/en/) page that details all built-in functions available to use in your code as you create projects.
+*
 
 ## Lab 9: The IDE, Libraries, and Manipulating Input  
 The first two labs will be spent getting to know the Arduino, the Elegoo starter kit components, and on introductory tutorials that show us how to program and implement different examples. Elegoo provides a [tutorial booklet](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf) that we will reference (you will also be asked to watch YouTube videos and other tutorials). 
@@ -30,12 +39,25 @@ The super [super starter kit booklet ](http://www.myqueenstown.org/pdf/Elegoo%20
 **For this lab, we'll be using**: (1) Elegoo Uno R3, (1) 5mm red LED, (1) x220 ohm resistor, (1) x1k ohm resistor, (1)x 10k ohm resistor, (2)x M-M wires (male to male jumper wires) 
 
 ### Lab Lessons  
-Lab 9 walks through lessons 0-5 of the starter kit packet. [This](https://www.youtube.com/watch?v=SJ6MAKyyPKA) tutorial may be helpful to follow if you need a better visual aid aside from images in the booklet. 
+Lab 9 walks through lessons 0-5 of the [starter kit booklet](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf). [This](https://www.youtube.com/watch?v=SJ6MAKyyPKA) tutorial may be helpful to follow if you need a better visual aid aside from images in the booklet. The starter code for these lessons is not located on Github, we will use the built-in example code from the Arduino IDE (open the software and click File > Examples to see example code) 
 
 **Lesson 0: Installing the IDE** 
 
 Details the process of installing and configuring the Arduino IDE for both Windows and Mac OS X. 
 
 **Lesson 1: Adding Libraries and Opening Serial Monitor 
+Once you are comfortable with the Arduino software and using the built-in functions, you may want to extend the ability of your Arduino with additional libraries. See the booklet on [installing a library](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=20), then skip to the **Arduino Serial Monitor** section pg 25. 
 
- 
+**Lesson 2: Blink**
+In [this lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=29), you will learn how to program your UNO R3 controller board to blink the Arduino's built-in LED, and how to download programs by basic steps. 
+
+To find the starter code, open the Arduino IDE software then click File > Examples > 01.Basics > Blink , then follow along with the lesson that is linked in the paragraph above this one. 
+
+**Lesson 3: LED**
+In [this lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=40), you will learn how to change the brightness of an LED by using different values of resistor. 
+
+**Lesson 4: RGB LED** 
+This [lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=47) starts with an LED in Red color state, then fades to Green, then Blue, and finally, back to Red (cycling through colors) 
+
+**Lesson 5: Digital Inputs** 
+ The [digital inputs lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=56) uses push buttons with digital inputs to turn an LED on and off. Pressing the button will turn the LED on, and pressing the other buttons will turn it off. 
