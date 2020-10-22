@@ -68,11 +68,13 @@ We're modifying the example code to make the LED blink faster. Updated code shou
 **Lesson 3: LED**
 
 In [this lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=40), you will learn how to change the brightness of an LED by using different values of resistors. The list of components needed is listed in the lesson (linked), the components look like this:
+
 ![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson3_1.1.png)
 
 **please read the lesson, it provides great detail on LEDs, resistors, breadboards etc.**
 
 There are wiring diagrams and photos in the lesson, but here's an image of what my board looks like: 
+
 ![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson3_2.jpg)
 ![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson3_3.jpg)
 
@@ -84,12 +86,15 @@ If you remove and re-insert the red wire, you can see how it acts like a switch 
 This [lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=47) starts with an LED in Red color state, then fades to Green, then Blue, and finally, back to Red (cycling through colors) 
 
 A list of materials is included in this section of the booklet, but heres what everything looks like: 
+
 ![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson4_1.jpg)
 
 Your code should look like this:
+
 ![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson4_2.png)
 
 The final board will include the RGB LED that cycles through varying shades of red, green, and blue. See the wiring diagram on page 55
+
 ![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson4_3.GIF)
 
 
