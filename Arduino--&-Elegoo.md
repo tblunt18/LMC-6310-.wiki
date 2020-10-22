@@ -59,7 +59,10 @@ In [this lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%
 To find the starter code, open the Arduino IDE software then click File > Examples > 01.Basics > Blink , then follow along with the lesson that is linked in the paragraph above this one. You'll need to rename the example file, as Arduino example code is 'read only'.
 
 When you plug the UNO board into your computer, the LED that we're manipulating should already be on, like this:
-![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/IMG_8580.mov)
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson2_1.GIF)
+
+We're modifying the example code to make the LED blink faster. Updated code should look like this: (there is also a screenshot in the booklet that we're following along with)
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson2_2.png)
 
 
 **Lesson 3: LED**
