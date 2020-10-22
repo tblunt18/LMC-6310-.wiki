@@ -83,6 +83,16 @@ If you remove and re-insert the red wire, you can see how it acts like a switch 
 
 This [lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=47) starts with an LED in Red color state, then fades to Green, then Blue, and finally, back to Red (cycling through colors) 
 
+A list of materials is included in this section of the booklet, but heres what everything looks like: 
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson4_1.jpg)
+
+Your code should look like this:
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson4_2.png)
+
+The final board will include the RGB LED that cycles through varying shades of red, green, and blue. See the wiring diagram on page 55
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson4_3.GIF)
+
+
 **Lesson 5: Digital Inputs** 
  
 The [digital inputs lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=56) uses push buttons with digital inputs to turn an LED on and off. Pressing the button will turn the LED on, and pressing the other buttons will turn it off. 
