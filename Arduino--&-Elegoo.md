@@ -67,7 +67,8 @@ We're modifying the example code to make the LED blink faster. Updated code shou
 
 **Lesson 3: LED**
 
-In [this lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=40), you will learn how to change the brightness of an LED by using different values of resistor. 
+In [this lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=40), you will learn how to change the brightness of an LED by using different values of resistors. The list of components needed is listen in the lesson (linked), the components look like this:
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson3_1.png)
 
 **Lesson 4: RGB LED** 
 
