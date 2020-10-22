@@ -49,11 +49,18 @@ Details the process of installing and configuring the Arduino IDE for both Windo
 
 Once you are comfortable with the Arduino software and using the built-in functions, you may want to extend the ability of your Arduino with additional libraries. See the booklet on [installing a library](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=20), then skip to the **Arduino Serial Monitor** section pg 25. 
 
+**NOTE** If you're using Mac OS X when opening the serial monitor, you'll need to click Tools > Port > then select the port you want to use. Then, click Tools > Serial Monitor to open the serial monitor window. It should look like this 
+![Serial Monitor Snapshot](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson1.png)
+
 **Lesson 2: Blink**
 
 In [this lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=29), you will learn how to program your UNO R3 controller board to blink the Arduino's built-in LED, and how to download programs by basic steps. 
 
-To find the starter code, open the Arduino IDE software then click File > Examples > 01.Basics > Blink , then follow along with the lesson that is linked in the paragraph above this one. 
+To find the starter code, open the Arduino IDE software then click File > Examples > 01.Basics > Blink , then follow along with the lesson that is linked in the paragraph above this one. You'll need to rename the example file, as Arduino example code is 'read only'.
+
+When you plug the UNO board into your computer, the LED that we're manipulating should already be on, like this:
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/IMG_8580.mov)
+
 
 **Lesson 3: LED**
 
