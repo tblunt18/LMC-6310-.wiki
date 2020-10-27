@@ -30,6 +30,24 @@ describes the functions needed to work with digital and analog input and output 
 * Arduino provides a [Language Reference](https://www.arduino.cc/reference/en/) page that details all built-in functions available to use in your code as you create projects.
 *
 
+***
+
+## Lab 10: Basic Inputs, Outputs, & Connectivity  
+The first two labs will be spent getting to know the Arduino, the Elegoo starter kit components, and on introductory tutorials that show us how to program and implement different examples. This projects requires the use of at least one "input", one "output", and the inclusion of connectivity (i.e. sending data from the Arduino board to our program). 
+
+We'll start by understanding how specific I/O components work on their own, and then we'll do an integrated example at the end, which combines multiple components to make a complete mini project. 
+
+### Lab Lessons  
+Lab 10 makes use of some of the lessons from the [starter kit booklet](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf). [This](https://www.youtube.com/watch?v=SJ6MAKyyPKA) tutorial may be helpful to follow if you need a better visual aid aside from images in the booklet. We will also follow other projects from the web. 
+
+**Lesson 9: Servos**    
+[This lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=73) walks through the basics of using and connecting the servo motor 
+
+**Lesson 17: The Serial Monitor** 
+
+
+***
+
 ## Lab 9: The IDE, Libraries, and Manipulating Input  
 The first two labs will be spent getting to know the Arduino, the Elegoo starter kit components, and on introductory tutorials that show us how to program and implement different examples. Elegoo provides a [tutorial booklet](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf) that we will reference (you will also be asked to watch YouTube videos and other tutorials). 
 
