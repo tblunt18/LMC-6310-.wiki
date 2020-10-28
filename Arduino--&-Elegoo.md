@@ -43,19 +43,39 @@ Lab 10 makes use of some of the lessons from the [starter kit booklet](http://ww
 
 **Basic Servo Motor Output**    
 
-[This lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=73) walks through the basics of using and connecting the servo motor. The exercise sends electric pulses to the UNO board, which then tells the servo which direction to move. 
+[This lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=73) walks through the basics of using and connecting the servo motor. The exercise sends electric pulses to the UNO board, which then tells the servo which direction to move. **grab the sample code under Arduino > Lab 10 > servo**
+
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_s1.jpg)
 
 Grab 1x UNO board, 1x servo motor, 3x male-to-male wires and follow along with the linked example  
 
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_s2.jpg)
+
+You can choose from 1 of 3 blades to attach to the servo motor 
+
+Here's what it'll look like 
+
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_s3.GIF)
+
 **Potentiometer Input** 
 
-Since we'll be using the potentiometer in another part of today's lab, you'll work through [this lesson](https://www.instructables.com/Arduino-Potentiometer-Analog-Input-Tinkercad/) from Autodesk's Tinkercad website. You may want to follow this [youtube video](https://www.youtube.com/watch?v=-EDYMQ9lczA) if you're prefer more visual aid. 
+Since we'll be using the potentiometer in another part of today's lab, you'll work through [this lesson](https://www.instructables.com/Arduino-Potentiometer-Analog-Input-Tinkercad/) from Autodesk's Tinkercad website. You may want to follow this [youtube video](https://www.youtube.com/watch?v=-EDYMQ9lczA) if you're prefer more visual aid. **grab the sample code under Arduino > Lab 10 > potentiometer**
 
-Here's what you'll need:  
+Here's what you'll need: 
+
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_p1.jpg) 
+
+After everything is connected, your board will look something like this:
+
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_p2.jpg)
 
 **Using the Potentiometer, Servo Motor, and LED together**
 
-Now we'll combine the previous exercises to create a circuit that uses the potentiometer to control the LED brightness. When the LED reaches a certain brightness, the servo motor will move. 
+Now we'll combine the previous exercises to create a circuit that uses the potentiometer to control the LED brightness. When the LED reaches a certain brightness, the servo motor will move. **grab the sample code under Arduino > Lab 10 > servo_and_potentiometer**
+
+Connect both components and upload the servo_and_potentiometer code to the board. Here's an example 
+
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_ps1.GIF)
 
 ### Lab Part B - Advanced I/O
 For Part B of the lab, we'll be playing with a different set of inputs and outputs. For the input we'll use the ulrasonic sensor, and the output will be the movement of the stepper motor. 
@@ -63,6 +83,10 @@ For Part B of the lab, we'll be playing with a different set of inputs and outpu
 **Ultrasonic Sensor** 
 
 Let's use [this example](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=77) to complete this very simple circuit for the ultrasonic sensor, which will be used at the end of Part B. Grab the ultrasonic sensor and four female-to-male wires. 
+
+Here's what you'll need: 
+
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_u1.jpg)
 
 **Stepper Motor** 
 
