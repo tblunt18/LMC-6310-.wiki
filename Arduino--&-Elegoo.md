@@ -86,13 +86,15 @@ Let's use [this example](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starte
 
 Here's what you'll need: 
 
-![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_u1.jpg)
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_sm1.jpg)
 
 **Stepper Motor** 
 
 This exercise walks through one way of driving the stepper motor. Refer to the Elegoo [exercise here](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=153) to complete this part of the lab.
 
 Here's what you'll need:   
+
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_u1.jpg)
 
 **Combining I/O & Serial Monitor Debugging** 
 
