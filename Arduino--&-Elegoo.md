@@ -86,7 +86,8 @@ Let's use [this example](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starte
 
 Here's what you'll need: 
 
-![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_sm1.jpg)
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_u1.jpg)
+
 
 **2) Stepper Motor** 
 
@@ -94,7 +95,7 @@ This exercise walks through one way of driving the stepper motor. Refer to the E
 
 Here's what you'll need:   
 
-![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_u1.jpg)
+![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_sm1.jpg)
 
 **3) Combining I/O & Serial Monitor Debugging** 
 
