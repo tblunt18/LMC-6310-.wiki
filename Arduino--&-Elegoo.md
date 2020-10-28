@@ -41,7 +41,7 @@ We'll start by understanding how specific I/O components work on their own, and 
   
 Lab 10 makes use of some of the lessons from the [starter kit booklet](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf). [This](https://www.youtube.com/watch?v=SJ6MAKyyPKA) tutorial may be helpful to follow if you need a better visual aid aside from images in the booklet. We will also follow other projects from the web. 
 
-**Basic Servo Motor Output**    
+**1) Basic Servo Motor Output**    
 
 [This lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=73) walks through the basics of using and connecting the servo motor. The exercise sends electric pulses to the UNO board, which then tells the servo which direction to move. **grab the sample code under Arduino > Lab 10 > servo**
 
@@ -57,7 +57,7 @@ Here's what it'll look like
 
 ![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_s3.GIF)
 
-**Potentiometer Input** 
+**2) Potentiometer Input** 
 
 Since we'll be using the potentiometer in another part of today's lab, you'll work through [this lesson](https://www.instructables.com/Arduino-Potentiometer-Analog-Input-Tinkercad/) from Autodesk's Tinkercad website. You may want to follow this [youtube video](https://www.youtube.com/watch?v=-EDYMQ9lczA) if you're prefer more visual aid. **grab the sample code under Arduino > Lab 10 > potentiometer**
 
@@ -69,7 +69,7 @@ After everything is connected, your board will look something like this:
 
 ![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_p2.jpg)
 
-**Using the Potentiometer, Servo Motor, and LED together**
+**3) Using the Potentiometer, Servo Motor, and LED together**
 
 Now we'll combine the previous exercises to create a circuit that uses the potentiometer to control the LED brightness. When the LED reaches a certain brightness, the servo motor will move. **grab the sample code under Arduino > Lab 10 > servo_and_potentiometer**
 
@@ -80,7 +80,7 @@ Connect both components and upload the servo_and_potentiometer code to the board
 ### Lab Part B - Advanced I/O
 For Part B of the lab, we'll be playing with a different set of inputs and outputs. For the input we'll use the ulrasonic sensor, and the output will be the movement of the stepper motor. 
 
-**Ultrasonic Sensor** 
+**1) Ultrasonic Sensor** 
 
 Let's use [this example](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=77) to complete this very simple circuit for the ultrasonic sensor, which will be used at the end of Part B. Grab the ultrasonic sensor and four female-to-male wires. 
 
@@ -88,7 +88,7 @@ Here's what you'll need:
 
 ![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_sm1.jpg)
 
-**Stepper Motor** 
+**2) Stepper Motor** 
 
 This exercise walks through one way of driving the stepper motor. Refer to the Elegoo [exercise here](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=153) to complete this part of the lab.
 
@@ -96,7 +96,10 @@ Here's what you'll need:
 
 ![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/Lab10_u1.jpg)
 
-**Combining I/O & Serial Monitor Debugging** 
+**3) Combining I/O & Serial Monitor Debugging** 
+
+**4) Give It A Try (extra practice)**
+Once you're finished with Parts A and B of the lab, try your hand at completing [lessons 16](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=109) & [17](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=116) from the Elegoo workbook. These two lessons are good practice for learning how to power multiple components on the board through the 74HC595 device, and using multiple resistors. [Lesson 17](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=116) builds on [Lesson 16](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=109), with the inclusion of a helpful tutorial on using the serial monitor to control the LED from your computer. 
 
 ***
 
