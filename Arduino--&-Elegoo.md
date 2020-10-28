@@ -32,23 +32,49 @@ describes the functions needed to work with digital and analog input and output 
 
 ***
 
-## Lab 10: Basic Inputs, Outputs, & Connectivity  
+## Lab 10: Inputs, Outputs, & Connectivity | Basic + Advanced (10/30/20) 
 The first two labs will be spent getting to know the Arduino, the Elegoo starter kit components, and on introductory tutorials that show us how to program and implement different examples. This projects requires the use of at least one "input", one "output", and the inclusion of connectivity (i.e. sending data from the Arduino board to our program). 
 
 We'll start by understanding how specific I/O components work on their own, and then we'll do an integrated example at the end, which combines multiple components to make a complete mini project. 
 
-### Lab Lessons  
+### Lab Part A - Basic I/O
+  
 Lab 10 makes use of some of the lessons from the [starter kit booklet](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf). [This](https://www.youtube.com/watch?v=SJ6MAKyyPKA) tutorial may be helpful to follow if you need a better visual aid aside from images in the booklet. We will also follow other projects from the web. 
 
-**Lesson 9: Servos**    
-[This lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=73) walks through the basics of using and connecting the servo motor 
+**Basic Servo Motor Output**    
 
-**Lesson 17: The Serial Monitor** 
+[This lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=73) walks through the basics of using and connecting the servo motor. The exercise sends electric pulses to the UNO board, which then tells the servo which direction to move. 
 
+Grab 1x UNO board, 1x servo motor, 3x male-to-male wires and follow along with the linked example  
+
+**Potentiometer Input** 
+
+Since we'll be using the potentiometer in another part of today's lab, you'll work through [this lesson](https://www.instructables.com/Arduino-Potentiometer-Analog-Input-Tinkercad/) from Autodesk's Tinkercad website. You may want to follow this [youtube video](https://www.youtube.com/watch?v=-EDYMQ9lczA) if you're prefer more visual aid. 
+
+Here's what you'll need:  
+
+**Using the Potentiometer, Servo Motor, and LED together**
+
+Now we'll combine the previous exercises to create a circuit that uses the potentiometer to control the LED brightness. When the LED reaches a certain brightness, the servo motor will move. 
+
+### Lab Part B - Advanced I/O
+For Part B of the lab, we'll be playing with a different set of inputs and outputs. For the input we'll use the ulrasonic sensor, and the output will be the movement of the stepper motor. 
+
+**Ultrasonic Sensor** 
+
+Let's use [this example](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=77) to complete this very simple circuit for the ultrasonic sensor, which will be used at the end of Part B. Grab the ultrasonic sensor and four female-to-male wires. 
+
+**Stepper Motor** 
+
+This exercise walks through one way of driving the stepper motor. Refer to the Elegoo [exercise here](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=153) to complete this part of the lab.
+
+Here's what you'll need:   
+
+**Combining I/O & Serial Monitor Debugging** 
 
 ***
 
-## Lab 9: The IDE, Libraries, and Manipulating Input  
+## Lab 9: The IDE, Libraries, and Manipulating Input (10/23/20) 
 The first two labs will be spent getting to know the Arduino, the Elegoo starter kit components, and on introductory tutorials that show us how to program and implement different examples. Elegoo provides a [tutorial booklet](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf) that we will reference (you will also be asked to watch YouTube videos and other tutorials). 
 
 ### What's in the Kit? 
