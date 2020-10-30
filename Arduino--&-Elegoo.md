@@ -99,6 +99,8 @@ Here's what you'll need:
 
 **3) Combining I/O & Serial Monitor Debugging** 
 
+The task here is to combine the steps that you took to assemble the ultrasonic sensor and the stepper motor, and put assemble then on the same board so that they both work together. You will need to combine the code for the sensor and for the stepper in order to upload code that operates both components to the UNO board. 
+
 **4) Give It A Try (extra practice)**
 Once you're finished with Parts A and B of the lab, try your hand at completing [lessons 16](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=109) & [17](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=116) from the Elegoo workbook. These two lessons are good practice for learning how to power multiple components on the board through the 74HC595 device, and using multiple resistors. [Lesson 17](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=116) builds on [Lesson 16](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=109), with the inclusion of a helpful tutorial on using the serial monitor to control the LED from your computer. 
 
