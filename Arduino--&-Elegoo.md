@@ -28,10 +28,27 @@ describes the functions needed to work with digital and analog input and output 
 
 ## Resources 
 * Arduino provides a [Language Reference](https://www.arduino.cc/reference/en/) page that details all built-in functions available to use in your code as you create projects.
-*
+* Here are over 200 mini projects built using Elegoo componentss https://www.hackster.io/elegooofficial/projects
+* 
 
 ***
 
+## Lab 11: Inputs, Outputs, & Household Items | Basic (11/06/20) 
+**Recall the Project 3 description on canvas: find an object in your household and build a tangible interaction with it to emphasize what form of expression is possible with it; how can digital media assist to turn the object into a performative one?**
+
+With this in mind, we will still be exploring inputs and outputs but we shift to working on ways to extend a household item with the components of the Elegoo kit. Today's labs will be at the basic level, but students with more Arduino experience are encouraged to experiment with more complex examples found on the web (or to start on project 3). 
+
+The following examples extend some common things that we all are likely to have laying around somewhere in our homes. 
+
+1) Social Distancing Buddy 
+Hackster IO has put together an example that uses some of the basic elements from the Elegoo complete starter kit. It extends a piece of cardboard (you can also experiment with cutting the necessary holes into a stack of paper) to make a social distancing buddy. Click this link to follow along with the example to create your Buddy. 
+
+You'll need: Arduino UNO board, ultrasonic sensor, buzzer, jumper wires, 9V battery 
+
+![](https://hackster.imgix.net/uploads/attachments/1209192/_XOowoBYuUg.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+2) 
+ 
 ## Lab 10: Inputs, Outputs, & Connectivity | Basic + Advanced (10/30/20) 
 The first two labs will be spent getting to know the Arduino, the Elegoo starter kit components, and on introductory tutorials that show us how to program and implement different examples. This projects requires the use of at least one "input", one "output", and the inclusion of connectivity (i.e. sending data from the Arduino board to our program). 
 
