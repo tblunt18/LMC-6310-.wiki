@@ -29,7 +29,9 @@ describes the functions needed to work with digital and analog input and output 
 ## Resources 
 * Arduino provides a [Language Reference](https://www.arduino.cc/reference/en/) page that details all built-in functions available to use in your code as you create projects.
 * Here are over 200 mini projects built using Elegoo componentss https://www.hackster.io/elegooofficial/projects
-* 
+* Visit the Makezine project gallery for tons of inspiration for projects https://makeprojects.com/home?utm_source=makezine_nav
+* Instructables posts well explained arduino project examples and ideas  https://www.instructables.com/Arduino-Projects/
+* Projects from Hacker IO that aren't Elegoo specific https://www.hackster.io/arduino/projects
 
 ***
 
@@ -40,7 +42,7 @@ With this in mind, we will still be exploring inputs and outputs but we shift to
 
 The following examples extend some common things that we all are likely to have laying around somewhere in our homes. 
 
-1) Social Distancing Buddy (tasks A & B) basic
+### *1 Social Distancing Buddy (tasks A & B) basic*
 Hackster IO has put together an example that uses some of the basic elements from the Elegoo complete starter kit. It extends a piece of cardboard (you can also experiment with cutting the necessary holes into a stack of paper) to make a social distancing buddy. Click this link to follow along with the example to create your Buddy. 
 
 Task A: You'll need: Arduino UNO board, ultrasonic sensor, buzzer, jumper wires, 9V battery to assemble the social distancing buddy 
@@ -51,7 +53,7 @@ Task B: Connect the LCD module to display the distance that a person is from the
 
 Your LCD module should be integrated with the rest of the components in your social distancing buddy
 
-2) Joystick-controlled Objects (advanced) 
+### **2 Joystick-controlled Objects (advanced)** 
 
 In this example from [Instructables](https://www.instructables.com/Fun-Projects-With-Elegoo-Uno-R3-Super-Start-Kit-Jo/), you'll be trying to control the direction and speed of a DC motor by a joystick with the help of Arduino. You'll make this integrated by attaching the joystick to a household item of your choosing (the base that connects to the joystick can be screwed into surfaces). 
 
@@ -61,9 +63,14 @@ All of the elements you need can be found in your Elegoo complete starter kits, 
 
 ![](https://hackster.imgix.net/uploads/attachments/556192/FUW1Y0LJL47H50K.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 
-3) Light Sensing and Cellphones 
+Once everything is working, think of an object to connect your joystick to and consider the user experience of making this object performative 
 
+### **3 Light sensing, cellphones + other objects** 
+The photocell is an analog input that senses light, where light values can be used to make decisions and trigger other components in our circuits. Since this is our first look at the photocell, see [this basic example](https://www.hackster.io/NechaevXG7/photocell-controlled-led-bf3e36) circuit to get an idea for how it works (be sure to look at the code as well). 
 
+Once you know how the photocell works, choose an object for the photocell to control (i.e. servo motor connected to a household object). Connect your chosen object to the breadboard (reference the wiring diagram for whatever example you choose) and tweak the photocell code to trigger your object depending on light levels. 
+
+The flashlight from your cellphone (you could also use an actual flashlight) can be made part of the performative experience of this example. It is an item that most of us have that can be used to trigger the photocell, which will trigger another element. 
 
 ***
 
