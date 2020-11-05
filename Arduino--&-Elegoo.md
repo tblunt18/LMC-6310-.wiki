@@ -33,14 +33,14 @@ describes the functions needed to work with digital and analog input and output 
 
 ***
 
-## Lab 11: I/O & Household Items | Basic (11/06/20) 
+## Lab 11: I/O & Household Items | Basic + Advanced (11/06/20) 
 **Recall the Project 3 description on canvas: find an object in your household and build a tangible interaction with it to emphasize what form of expression is possible with it; how can digital media assist to turn the object into a performative one?**
 
 With this in mind, we will still be exploring inputs and outputs but we shift to working on ways to extend a household item with the components of the Elegoo kit. Today's labs will be at the basic level, but students with more Arduino experience are encouraged to experiment with more complex examples found on the web (or to start on project 3). 
 
 The following examples extend some common things that we all are likely to have laying around somewhere in our homes. 
 
-1) Social Distancing Buddy (tasks A & B)
+1) Social Distancing Buddy (tasks A & B) basic
 Hackster IO has put together an example that uses some of the basic elements from the Elegoo complete starter kit. It extends a piece of cardboard (you can also experiment with cutting the necessary holes into a stack of paper) to make a social distancing buddy. Click this link to follow along with the example to create your Buddy. 
 
 Task A: You'll need: Arduino UNO board, ultrasonic sensor, buzzer, jumper wires, 9V battery to assemble the social distancing buddy 
@@ -50,8 +50,23 @@ Task A: You'll need: Arduino UNO board, ultrasonic sensor, buzzer, jumper wires,
 Task B: Connect the LCD module to display the distance that a person is from the social distancing buddy. Here's an [example of the LCD display](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=99) in action that you can reference to connect it. You may need to grab your bread board for this task. 
 
 Your LCD module should be integrated with the rest of the components in your social distancing buddy
-2) 
- 
+
+2) Joystick-controlled Objects (advanced) 
+
+In this example from [Instructables](https://www.instructables.com/Fun-Projects-With-Elegoo-Uno-R3-Super-Start-Kit-Jo/), you'll be trying to control the direction and speed of a DC motor by a joystick with the help of Arduino. You'll make this integrated by attaching the joystick to a household item of your choosing (the base that connects to the joystick can be screwed into surfaces). 
+
+All of the elements you need can be found in your Elegoo complete starter kits, and are shown below (Arduino Uno, L293D, DC Motor, Joystick Module, Breadboard with DC Power supply, Jumper Wires) 
+
+![](https://content.instructables.com/ORIG/FKJ/EAJ6/JL47H50J/FKJEAJ6JL47H50J.jpg?auto=webp&frame=1&width=933&height=1024&fit=bounds&md=6bacc4bc2fabc2a9c175bd561b222108)
+
+![](https://hackster.imgix.net/uploads/attachments/556192/FUW1Y0LJL47H50K.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+3) Light Sensing and Cellphones 
+
+
+
+***
+
 ## Lab 10: Inputs, Outputs, & Connectivity | Basic + Advanced (10/30/20) 
 The first two labs will be spent getting to know the Arduino, the Elegoo starter kit components, and on introductory tutorials that show us how to program and implement different examples. This projects requires the use of at least one "input", one "output", and the inclusion of connectivity (i.e. sending data from the Arduino board to our program). 
 
