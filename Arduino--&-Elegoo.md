@@ -53,8 +53,6 @@ Task B: Connect the LCD module to display the distance that a person is from the
 
 Your LCD module should be integrated with the rest of the components in your social distancing buddy
 
-![](https://imgaz2.staticbg.com/thumb/large/oaupload/banggood/images/15/26/a6cc6d40-bd43-4fb6-961d-8a94c904dad6.JPG)
-
 ### **2 Joystick-controlled Objects (advanced)** 
 
 In this example from [Instructables](https://www.instructables.com/Fun-Projects-With-Elegoo-Uno-R3-Super-Start-Kit-Jo/), you'll be trying to control the direction and speed of a DC motor by a joystick with the help of Arduino. You'll make this integrated by attaching the joystick to a household item of your choosing (the base that connects to the joystick can be screwed into surfaces). 
