@@ -43,7 +43,7 @@ With this in mind, we will still be exploring inputs and outputs but we shift to
 The following examples extend some common things that we all are likely to have laying around somewhere in our homes. 
 
 ### *1 Social Distancing Buddy (tasks A & B) basic*
-Hackster IO has put together an example that uses some of the basic elements from the Elegoo complete starter kit. It extends a piece of cardboard (you can also experiment with cutting the necessary holes into a stack of paper) to make a social distancing buddy. Click this link to follow along with the example to create your Buddy. 
+[Hackster IO](https://www.hackster.io/vishurnc/social-distancing-buddy-b31b2b) has put together an example that uses some of the basic elements from the Elegoo complete starter kit. It extends a piece of cardboard (you can also experiment with cutting the necessary holes into a stack of paper) to make a social distancing buddy. Click this link to follow along with the example to create your Buddy. 
 
 Task A: You'll need: Arduino UNO board, ultrasonic sensor, buzzer, jumper wires, 9V battery to assemble the social distancing buddy 
 
