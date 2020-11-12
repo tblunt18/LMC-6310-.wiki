@@ -60,7 +60,7 @@ For a more in-depth explanation, see this informative blog posted at the [Machin
 
 ### *1 IR Remote Control with Display & Movement*
 
-*Task A:* In [this example ](https://create.arduino.cc/projecthub/razangry1731/ir-servo-with-lcd-display-and-buzzer-allarm-550a6e?ref=tag&ref_id=ir&offset=6), we will be connecting an input with two outputs to control an object attached to a servo motor. We'll learn how to make the servo move with an IR (infared) remote control and then display the degree measurement on an lcd screen. 
+**Task A:** In [this example ](https://create.arduino.cc/projecthub/razangry1731/ir-servo-with-lcd-display-and-buzzer-allarm-550a6e?ref=tag&ref_id=ir&offset=6), we will be connecting an input with two outputs to control an object attached to a servo motor. We'll learn how to make the servo move with an IR (infared) remote control and then display the degree measurement on an lcd screen. 
 
 You'll need: a buzzer, servo motor, IR remote control, IR receiver, jumper wires, arduino UNO, breadboard, potentiometer, and LCD display
 
@@ -68,20 +68,24 @@ You'll need: a buzzer, servo motor, IR remote control, IR receiver, jumper wires
 
 The wiring diagram and starter code can be found [here](https://create.arduino.cc/projecthub/razangry1731/ir-servo-with-lcd-display-and-buzzer-allarm-550a6e?ref=tag&ref_id=ir&offset=6), but see the image below for an idea of the modified setup. 
 
-*Task B:* Let's modify the Task A to use the stepper motor this time. While wiring may look slightly different, [reference this example](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=161) 
+**Task B:** Let's modify the Task A to use the stepper motor this time. While wiring may look slightly different, [reference this example](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=161) 
 to replace the servo motor with the stepper motor. You will need to modify the code to manipulate the stepper motor instead, but be sure to keep the LCD screen and other components functional. There is also another example of using the remote to drive a stepper motor [here](https://www.adeept.com/learn/tutorial-38.html), for a reference other than the Elegoo starter kit booklet (the starter code included). 
 
 ![](https://www.adeept.com/upload/learn/image/20190820/1566272912958766.png)
 
-*Task C:* Find or create a lightweight item to attach to your motor in order to control its movement. There are lots of youtube videos that show simple to complex configurations of stepper motors and objects. Here are some videos for reference:
+**Task C:** Find or create a lightweight item to attach to your motor in order to control its movement. There are lots of youtube videos that show simple to complex configurations of stepper motors and objects. These videos show projects that connect objects to either of the two motor types using hot glue, string, soldering irons etc., so there are several methods for achieving the attachment. Here are some videos for reference:
 
 * https://www.youtube.com/watch?v=KPelWQ7XBu4 (at 0:56 , you'll see a pencil-looking object connected to a stepper motor, the motor moves based on sound input) 
 
 * https://www.youtube.com/watch?v=KPelWQ7XBu4 (at 4:25 , several servo motors are attached to a fan and bubble wand. you'll need to purchase additional motors to imitate a more complex example like this)
 
-* https://www.youtube.com/watch?v=kA_pbMR6jVs this example shows popsicle sticks attached to several servos, which are controlled by a joystick (see last week's lab for the joystick example. you can attach the joystick to a variety of household items if you choose to use it for your project) 
+* https://www.youtube.com/watch?v=kA_pbMR6jVs this example shows popsicle sticks attached to several servos, which are controlled by a joystick (see last week's lab for the joystick example. you can attach the joystick to a variety of household items if you choose to use it for your project) here https://urbanarmor.org/news/ is a similar example with popsicle sticks that could be considered a performative extension
 
+* https://www.youtube.com/watch?v=9yrP1CZN3Ds this example uses one servo motor and the ultrasonic sensor to create a smart dustbin. it's a good example of how to connect strings to the servo. 
 
+[Other examples](https://create.arduino.cc/projecthub/doug-domke/servo-motor-artwork-79e2d3) make use of many motors, with home made paper strips attached to each motor to simulate "servo motor artwork" as seen below 
+
+![](https://hackster.imgix.net/uploads/attachments/985796/blob_Bx79isDDur.blob?auto=compress%2Cformat&w=900&h=675&fit=min) 
 
 ***
 
