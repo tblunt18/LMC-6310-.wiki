@@ -35,6 +35,40 @@ describes the functions needed to work with digital and analog input and output 
 
 ***
 
+## Lab 12: Continuing I/O & Household Items  (11/13/20) 
+**Recall the Project 3 description on canvas: find an object in your household and build a tangible interaction with it to emphasize what form of expression is possible with it; how can digital media assist to turn the object into a performative one?**
+
+With this in mind, we will still be exploring inputs and outputs but we shift to working on ways to extend a household item with the components of the Elegoo kit. Today's labs will be at the basic level, but students with more Arduino experience are encouraged to experiment with more complex examples found on the web (or to start on project 3). 
+
+As motors are interesting output devices used in many creative projects, we'll be further exploring the differences between the stepper and servo motors to understand when to choose between the two as you think about your own ideas for project #3. We'll also incorporate other input and output devices found in our kits, but you can also experiment with your own combinations. 
+
+*Background: The Servo Motor VS Stepper Motor*
+
+"Choosing the right motor is critical for the efficiency and productivity of your motion control applications. It can be difficult to choose between servo motors and stepper motors as there are so many considerations: cost, torque, efficiency, speed, circuitry and more. It helps to first understand what differentiates these motors and the particular pros and cons each provides. You can then align the capabilities of the motor with the needs of your application.
+
+The main difference between these motors comes from the overall pole count. Stepper motors have a high pole count, usually between 50 and 100. Servo motors have a low pole count – between 4 and 12. This difference in pole count means that stepper motors move incrementally with a consistent pulse in a closed loop system. Servo motors require an encoder to adjust pulses for position control.
+
+_pros and cons of stepper motors_: Stepper motors, due to their high pole count, offer precision drive control for motion control applications. They have a high torque at low speeds, and they’re also relatively inexpensive and widely available.
+
+Stepper motors have limitations though. At high-speeds, they lose nearly all of their torque, sometimes up to 80%. They produce high vibrations levels and are prone to resonance issues. Stepper motors also produce high amounts of heat, which can be an issue in certain applications.
+
+_pros and cons of servo motors_: The main benefit of servo motors is they provide high levels of torque at high speed – something stepper motors can’t do. They also operate at 80 – 90% efficiency. Servo motors have many advantages, but a major drawback is that they are more expensive than stepper motors" (we shouldn't have to worry about this, unless you'll be purchasing extra motors that aren't part of the Elegoo kit).
+
+-- excerpts from the [Motion Control & Motors Blog](https://www.motioncontrolonline.org/blog-article.cfm/Servo-Motors-vs-Stepper-Motors-in-Motion-Control-How-to-Choose-the-Right-One-for-Your-Application/34) 
+
+### *1 IR Remote Control with Display & Movement*
+
+*Task A:* In [this example ](https://create.arduino.cc/projecthub/razangry1731/ir-servo-with-lcd-display-and-buzzer-allarm-550a6e?ref=tag&ref_id=ir&offset=6), we will be connecting an input with two outputs to control an object attached to a servo motor. We'll learn how to make the servo move with an IR (infared) remote control and then display the degree measurement on an lcd screen. 
+
+You'll need: a buzzer, servo motor, IR remote control, IR receiver, jumper wires, arduino UNO, breadboard, potentiometer, and LCD display
+
+![](https://hackster.imgix.net/uploads/attachments/1195802/_c3n08aQG4F.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+The wiring diagram and starter code can be found [here](https://create.arduino.cc/projecthub/razangry1731/ir-servo-with-lcd-display-and-buzzer-allarm-550a6e?ref=tag&ref_id=ir&offset=6), but see the image below for an idea of the modified setup. 
+
+*Task B:* Let's use the stepper motor 
+***
+
 ## Lab 11: I/O & Household Items | Basic + Advanced (11/06/20) 
 **Recall the Project 3 description on canvas: find an object in your household and build a tangible interaction with it to emphasize what form of expression is possible with it; how can digital media assist to turn the object into a performative one?**
 
