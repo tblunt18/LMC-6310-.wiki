@@ -42,7 +42,7 @@ With this in mind, we will still be exploring inputs and outputs but we shift to
 
 As motors are interesting output devices used in many creative projects, we'll be further exploring the differences between the stepper and servo motors to understand when to choose between the two as you think about your own ideas for project #3. We'll also incorporate other input and output devices found in our kits, but you can also experiment with your own combinations. 
 
-*Background: The Servo Motor VS Stepper Motor*
+### *Background: The Servo Motor VS Stepper Motor*
 
 "Choosing the right motor is critical for the efficiency and productivity of your motion control applications. It can be difficult to choose between servo motors and stepper motors as there are so many considerations: cost, torque, efficiency, speed, circuitry and more. It helps to first understand what differentiates these motors and the particular pros and cons each provides. You can then align the capabilities of the motor with the needs of your application.
 
@@ -56,6 +56,8 @@ _pros and cons of servo motors_: The main benefit of servo motors is they provid
 
 -- excerpts from the [Motion Control & Motors Blog](https://www.motioncontrolonline.org/blog-article.cfm/Servo-Motors-vs-Stepper-Motors-in-Motion-Control-How-to-Choose-the-Right-One-for-Your-Application/34) 
 
+For a more in-depth explanation, see this informative blog posted at the [Machine Design site](https://www.machinedesign.com/mechanical-motion-systems/article/21836868/whats-the-difference-between-servo-and-stepper-motors). It discusses additional pros, cons, details about sizes and speeds, implementations, and recommendations. 
+
 ### *1 IR Remote Control with Display & Movement*
 
 *Task A:* In [this example ](https://create.arduino.cc/projecthub/razangry1731/ir-servo-with-lcd-display-and-buzzer-allarm-550a6e?ref=tag&ref_id=ir&offset=6), we will be connecting an input with two outputs to control an object attached to a servo motor. We'll learn how to make the servo move with an IR (infared) remote control and then display the degree measurement on an lcd screen. 
@@ -66,7 +68,21 @@ You'll need: a buzzer, servo motor, IR remote control, IR receiver, jumper wires
 
 The wiring diagram and starter code can be found [here](https://create.arduino.cc/projecthub/razangry1731/ir-servo-with-lcd-display-and-buzzer-allarm-550a6e?ref=tag&ref_id=ir&offset=6), but see the image below for an idea of the modified setup. 
 
-*Task B:* Let's use the stepper motor 
+*Task B:* Let's modify the Task A to use the stepper motor this time. While wiring may look slightly different, [reference this example](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=161) 
+to replace the servo motor with the stepper motor. You will need to modify the code to manipulate the stepper motor instead, but be sure to keep the LCD screen and other components functional. There is also another example of using the remote to drive a stepper motor [here](https://www.adeept.com/learn/tutorial-38.html), for a reference other than the Elegoo starter kit booklet (the starter code included). 
+
+![](https://www.adeept.com/upload/learn/image/20190820/1566272912958766.png)
+
+*Task C:* Find or create a lightweight item to attach to your motor in order to control its movement. There are lots of youtube videos that show simple to complex configurations of stepper motors and objects. Here are some videos for reference:
+
+* https://www.youtube.com/watch?v=KPelWQ7XBu4 (at 0:56 , you'll see a pencil-looking object connected to a stepper motor, the motor moves based on sound input) 
+
+* https://www.youtube.com/watch?v=KPelWQ7XBu4 (at 4:25 , several servo motors are attached to a fan and bubble wand. you'll need to purchase additional motors to imitate a more complex example like this)
+
+* https://www.youtube.com/watch?v=kA_pbMR6jVs this example shows popsicle sticks attached to several servos, which are controlled by a joystick (see last week's lab for the joystick example. you can attach the joystick to a variety of household items if you choose to use it for your project) 
+
+
+
 ***
 
 ## Lab 11: I/O & Household Items | Basic + Advanced (11/06/20) 
