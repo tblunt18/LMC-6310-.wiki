@@ -46,9 +46,11 @@ Here's a list of APIs to explore as you create your projects
 Project 2 on Making Procedural Media is still a P5 project. You pick any piece that is currently in the High Museum of Atlanta (installations, paintings, vases, texts), and then think about what would happen if the piece came to life overnight at the museum. You will be bringing the piece to life by applying a procedural code onto the art piece of your choosing to activate it and make it move. This project should have an input that impacts the art piece and an output (which is the procedurally altered museum piece). For example, one may use sound as an input, where louder sounds generate a certain effect on the image. 
 
 ### Step 1: Thinking about Generative Art
+To get in the mind of thinking about mapping movement onto installations, lets first look for inspiration on the themes of generative art and bringing things to life. Spend about 15-20 minutes looking at what some projects present as generative/procedural art. Consider how the pieces move. Does the content on screen grow or pulse? is it moving organically? blinking? What is happening in the canvas over time? 
+
 The [projects at Nervous](https://n-e-r-v-o-u-s.com/projects/) take on generative art through procedurally creating connections with nature. 
 
-![](https://n-e-r-v-o-u-s.com/projects/i.php?/000/828/florescence1,270.180.80.60.crop.1425752739.gif)
+![](https://n-e-r-v-o-u-s.com/projects/i.php?/000/828/florescence1,270.180.80.60.crop.1425752739.gif) ![](https://n-e-r-v-o-u-s.com/projects/i.php?/000/831/hyphaeZoetrope2,270.180.80.60.crop.1425752913.gif)
 
 The [zoetropes](https://n-e-r-v-o-u-s.com/projects/sets/zoetropes/) project in particular nods to the procedural media assignment of bringing things "to life" in a different way. 
 
