@@ -46,7 +46,7 @@ Here's a list of APIs to explore as you create your projects
 Project 2 on Making Procedural Media is still a P5 project. You pick any piece that is currently in the High Museum of Atlanta (installations, paintings, vases, texts), and then think about what would happen if the piece came to life overnight at the museum. You will be bringing the piece to life by applying a procedural code onto the art piece of your choosing to activate it and make it move. This project should have an input that impacts the art piece and an output (which is the procedurally altered museum piece). For example, one may use sound as an input, where louder sounds generate a certain effect on the image. 
 
 ### Step 1: Thinking about Procedurality and Generative Art
-To get in the mind of thinking about mapping movement onto installations, lets first look for inspiration on the themes of generative art and bringing things to life. Spend about 15-20 minutes looking at what some projects present as generative/procedural art. Consider how the pieces move. Does the content on screen grow or pulse? is it moving organically? blinking? What is happening in the canvas over time? 
+To get in the mind of thinking about mapping movement onto installations, lets first look for inspiration on the themes of generative art and bringing things to life. Spend about 20-30 minutes looking at what some projects present as generative/procedural art. Consider how the pieces move. Does the content on screen grow or pulse? is it moving organically? blinking? What is happening in the canvas over time? 
 
 The [projects at Nervous](https://n-e-r-v-o-u-s.com/projects/) take on generative art through procedurally creating connections with nature. The [zoetropes](https://n-e-r-v-o-u-s.com/projects/sets/zoetropes/) project in particular nods to the procedural media assignment of bringing things "to life" in a different way. Visit their site for more examples.
 
@@ -60,9 +60,19 @@ Nervous also show us the concept of creating [generative geode puzzles](https://
 
 Notice how they apply a certain logic to an algorithm based on the body (i.e. modeling a function of the nervous system). In some examples, this is logic of taking individual "seeds" and programming them to spread until each of them reach a certain size helps to frame what occurs programmatically. For Nervous, models of the body and nervous system drive all of their generative work. What models are you interested in exploring? 
 
+-----------
+
 Jared Tarbell's "[gallery of computation](http://www.complexification.net/gallery/)" takes us through a variety of procedural projects inspired by nature, infrastructures, and other concepts. Tarbell writes: "The following images use tornado photography as a color substrate and approximately 2200 individually fitted boxes. The structure of the fitted box region is determined randomly using the order in which boxes appear. Those boxes that appear earlier have a greater chance of a larger size.". The [box fitting algorithm](http://www.complexification.net/gallery/machines/boxFitting/) is discussed further if you're inspired to use it.
 
 ![](http://www.complexification.net/timeline/WTsubstrate.jpg) ![](http://www.complexification.net/gallery/machines/boxFittingImg/boxA0014.jpg)
+
+----------
+
+Anders Hoff's [projects](https://inconvergent.net/generative/) are inspired by both biological and artistic representations to produce or alter art. An example is seen in Hoffs [digital remake](https://inconvergent.net/generative/linetrace/) of [John Frazen's](http://www.johnfranzen.com/each-line-one-breath.html) linework art. They note, "Essentially Franzen draws lines where each line traces the outline of the previously drawn line. As each hand drawn line will have slight variations, interesting patterns soon emerge."
+
+![](https://inconvergent.net/img/generative/linetrace1.jpg) ![](https://inconvergent.net/img/generative/differential-mesh3-tri.gif)
+
+In conceptualizing the algorithm's design that mimics Franzen's linework, Hoff notes "Drawing shapes on the computer is fairly straight forward. A line consists of a number of vertices (points) with an edge (segment) between them...drawing these lines the same way that Franzen does can be done by drawing curvy shapes with many vertices in them. The tracing behaviour is a bit more tricky, but there are a number of ways you can try." **Hoff keeps all projects listed in the gallery in a [GitHub repository](https://github.com/inconvergent?tab=repositories) that may be good to reference in this project**. 
 
 ### Step 2: Exploring New Logics
 play with logics that impact things
