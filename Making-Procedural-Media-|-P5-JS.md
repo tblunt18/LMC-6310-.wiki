@@ -54,15 +54,15 @@ The [projects at Nervous](https://n-e-r-v-o-u-s.com/projects/) take on generativ
 
 Nervous also show us the concept of creating [generative geode puzzles](https://n-e-r-v-o-u-s.com/projects/albums/geode-puzzle/), often starting with blank canvas to generate shapes. 
 
-![](https://n-e-r-v-o-u-s.com/projects/i.php?/001/283/orbicularGeode-back,medium.crop.1542398938.jpg) 
-
-![](https://n-e-r-v-o-u-s.com/projects/i.php?/001/282/maze,medium.crop.1542398921.gif) 
+![](https://n-e-r-v-o-u-s.com/projects/i.php?/001/283/orbicularGeode-back,medium.crop.1542398938.jpg) ![](https://n-e-r-v-o-u-s.com/projects/i.php?/001/282/maze,medium.crop.1542398921.gif) 
 
 ![](https://n-e-r-v-o-u-s.com/projects/i.php?/001/268/diagram-geodeGrow4,medium.crop.1542398276.png)
 
 Notice how they apply a certain logic to an algorithm based on the body (i.e. modeling a function of the nervous system). In some examples, this is logic of taking individual "seeds" and programming them to spread until each of them reach a certain size helps to frame what occurs programmatically. For Nervous, models of the body and nervous system drive all of their generative work. What models are you interested in exploring? 
 
+Jared Tarbell's "[gallery of computation](http://www.complexification.net/gallery/)" takes us through a variety of procedural projects inspired by nature, infrastructures, and other concepts. Tarbell writes: "The following images use tornado photography as a color substrate and approximately 2200 individually fitted boxes. The structure of the fitted box region is determined randomly using the order in which boxes appear. Those boxes that appear earlier have a greater chance of a larger size.". The [box fitting algorithm](http://www.complexification.net/gallery/machines/boxFitting/) is discussed further if you're inspired to use it.
 
+![](http://www.complexification.net/timeline/WTsubstrate.jpg) ![](http://www.complexification.net/gallery/machines/boxFittingImg/boxA0014.jpg)
 
 ### Step 2: Exploring New Logics
 play with logics that impact things
