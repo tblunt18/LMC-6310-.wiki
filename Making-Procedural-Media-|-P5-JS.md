@@ -128,15 +128,15 @@ Before we begin to program anything, let's take some time to think through how a
 
 2. study the image. what within that image can be brought "to life" through movement, humanization or stylizing, or some biological transformation? identify several of these instances in the piece you choose. 
 
-3. begin to create what you imagine to be a live image of the exhibit. think through how a user's input would change or add to the image that you're constructing.
+3. begin to create what you imagine to be a live image of the exhibit. think through how a user's input would change or add to the image that you're constructing. Canva allows you to create multiple pages for the same design so you can show steps for how your image shifts or changes over time/through interaction.
 
 _Here's my own example:_ 
 
 I found this exhibition on the High's website, it's on women photographers. Starting with an image of Zanele Muholi shown in the exhibition, I thought that it would be interesting to watch Zanele's hair come to life by taking some sort of procedural pattern or logic that mimics growth. For user input, the mouse movement would spread Zanele's hair in directions that follow the mouse. 
 
-![](https://high.org/wp-content/uploads/2020/09/2017.300-Muholi_o4.jpg) 
-
 <img src="https://high.org/wp-content/uploads/2020/09/2017.300-Muholi_o4.jpg" alt="alt text" width="500px" height="500">
+
+<img src="https://giphy.com/embed/tPxNV2nc4YsZRKQjMR" width="360" height="480" frameBorder="0">
 
 
 ### Next Lab (7): User-Altered Images Using the [Chromata API](https://www.michaelbromley.co.uk/experiments/chromata/#about) 
