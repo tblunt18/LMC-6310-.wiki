@@ -54,11 +54,11 @@ The [projects at Nervous](https://n-e-r-v-o-u-s.com/projects/) take on generativ
 
 Nervous also show us the concept of creating [generative geode puzzles](https://n-e-r-v-o-u-s.com/projects/albums/geode-puzzle/), often starting with blank canvas to generate shapes. 
 
-![](https://n-e-r-v-o-u-s.com/projects/i.php?/001/283/orbicularGeode-back,medium_large.1542398938.jpg) 
+![](https://n-e-r-v-o-u-s.com/projects/i.php?/001/283/orbicularGeode-back,medium.crop.1542398938.jpg) 
 
-![](https://n-e-r-v-o-u-s.com/projects/i.php?/001/282/maze,medium_large.1542398921.gif) 
+![](https://n-e-r-v-o-u-s.com/projects/i.php?/001/282/maze,medium.crop.1542398921.gif) 
 
-![](https://n-e-r-v-o-u-s.com/projects/i.php?/001/268/diagram-geodeGrow4,medium_large.1542398276.png)
+![](https://n-e-r-v-o-u-s.com/projects/i.php?/001/268/diagram-geodeGrow4,medium.crop.1542398276.png)
 
 Notice how they apply a certain logic to an algorithm based on the body (i.e. modeling a function of the nervous system). In some examples, this is logic of taking individual "seeds" and programming them to spread until each of them reach a certain size helps to frame what occurs programmatically. For Nervous, models of the body and nervous system drive all of their generative work. What models are you interested in exploring? 
 
