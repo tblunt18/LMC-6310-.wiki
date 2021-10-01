@@ -111,8 +111,31 @@ In weavesilk, **user input** is also extended through "Blue Dot Controls" where 
 
 Which controls or options will the user have when interacting with your procedural media? Will there be one or several input options? Do users get to determine the final output (i.e. rotation of images, colors etc)
 
-### Step 2: Exploring New Logics
-create the activity! 
+---------
+
+There are thousands of projects on the [Open Processing](https://openprocessing.org/browse/#) site to pull inspiration from for this project and the next project on Making Performative Media. These projects show us how others are playing with concepts of movement, displacement, humanization and more. A simple example of humanization with simple mouse input can be found in [Che-Yu Wu's](https://openprocessing.org/user/139364?view=sketches&o=168) Open Processing Project titled [Strange Robots](https://openprocessing.org/sketch/1150492). As the mouse moves across the screen, the facial expressions of robots shift. 
+
+![](https://openprocessing-usercontent.s3.amazonaws.com/thumbnails/visualThumbnail1244022@2x.jpg?hash=20210813001434) ![](https://openprocessing-usercontent.s3.amazonaws.com/thumbnails/visualThumbnail1250085@2x.jpg?hash=20210902092333)
+
+The [Misunderstood sketch](https://openprocessing.org/sketch/1250085) created by [Vamos](https://openprocessing.org/user/65884?view=sketches&o=108) starts with a distorted image with displaced pixels. The user then interacts with several different sliders to further shift or attempt to restore the image. 
+
+----------
+
+### Step 2: Design Activity 
+Before we begin to program anything, let's take some time to think through how a piece from the High Museum would come to life at a high level. Recall the different biological, natural, and artistic representations of systems that we've seen today. Then using [Canva](https://www.canva.com):
+
+1. start with a picture of an exhibit from the High Museum. try to find a piece that provides enough content to start with (it can still be a very simple exhibit)
+
+2. study the image. what within that image can be brought "to life" through movement, humanization or stylizing, or some biological transformation? identify several of these instances in the piece you choose. 
+
+3. begin to create what you imagine to be a live image of the exhibit. think through how a user's input would change or add to the image that you're constructing.
+
+_Here's my own example:_ 
+
+I found this exhibition on the High's website, it's on women photographers. Starting with an image of Zanele Muholi shown in the exhibition, I thought that it would be interesting to watch Zanele's hair come to life by taking some sort of procedural pattern or logic that mimics growth. For user input, the mouse movement would spread Zanele's hair in directions that follow the mouse. 
+
+![](https://high.org/wp-content/uploads/2020/09/2017.300-Muholi_o4.jpg) 
+
 
 ### Next Lab (7): User-Altered Images Using the [Chromata API](https://www.michaelbromley.co.uk/experiments/chromata/#about) 
 While you're thinking through possible systems, inputs, and outcomes that you would like to engage in your work, know that we'll be further exploring the Chromata API. This exercise walks us through 1) locating a procedural code and applying it to this project, and 2) adding options for user input to control the procedural code we choose. Starter-code will be available at the start of the next lab. 
