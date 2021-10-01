@@ -70,9 +70,22 @@ Jared Tarbell's "[gallery of computation](http://www.complexification.net/galler
 
 Anders Hoff's [projects](https://inconvergent.net/generative/) are inspired by both biological and artistic representations to produce or alter art. An example is seen in Hoffs [digital remake](https://inconvergent.net/generative/linetrace/) of [John Frazen's](http://www.johnfranzen.com/each-line-one-breath.html) linework art. They note, "Essentially Franzen draws lines where each line traces the outline of the previously drawn line. As each hand drawn line will have slight variations, interesting patterns soon emerge."
 
-![](https://inconvergent.net/img/generative/linetrace1.jpg) ![](https://inconvergent.net/img/generative/differential-mesh3-tri.gif)
+![](https://inconvergent.net/img/generative/linetrace1.jpg)
 
 In conceptualizing the algorithm's design that mimics Franzen's linework, Hoff notes "Drawing shapes on the computer is fairly straight forward. A line consists of a number of vertices (points) with an edge (segment) between them...drawing these lines the same way that Franzen does can be done by drawing curvy shapes with many vertices in them. The tracing behaviour is a bit more tricky, but there are a number of ways you can try." **Hoff keeps all projects listed in the gallery in a [GitHub repository](https://github.com/inconvergent?tab=repositories) that may be good to reference in this project**. 
+
+![](https://inconvergent.net/img/generative/differential-mesh3-tri.gif) ![](https://inconvergent.net/img/generative/sand-spline.gif)
+
+----------
+
+INTERACTIVE EXAMPLES 
+
+Remember, completion of this project requires a user's input. Applying a generative model that you find on the web is great, but you'll need to think about how a user input might map onto certain parts of whichever model you choose. 
+
+[Panoramical](http://www.panoramic.al/) is an interactive game that allows users to engage with the audio and visuals of the game through multiple inputs. It is a really complex example, but still gives us inspiration on user input possibilities. See this [video](https://www.youtube.com/watch?v=ym5ybqkCVX8) describing the gameplay. 
+
+![](http://kevinw.github.io/pano/vid/grow1.mp4)
+
 
 ### Step 2: Exploring New Logics
 play with logics that impact things
