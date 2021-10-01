@@ -35,11 +35,18 @@ https://www.youtube.com/watch?v=17WoOqgXsRM&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4Fi
 
 # APIs
 Here's a list of APIs to explore as you create your projects 
+_image based_
+
 * [Giphy API](https://api.giphy.com/) for pulling images from giphy’s database into your project.. [Tutorial](https://www.youtube.com/watch?v=mj8_w11MvH8&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r&index=10)
+* [Chromata API](https://www.michaelbromley.co.uk/experiments/chromata/#about)
+* [Metaweather API](https://p5js.org/examples/hello-p5-weather.html) gives you access to the weather….[Tutorial](https://p5js.org/examples/hello-p5-weather.html)
+
+_text based_
+
 * [NYTimes](https://developer.nytimes.com/get-started) allows you to access articles from the web...[Tutorial](https://www.youtube.com/watch?v=IMne3LY4bks&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r&index=9)
 * [Wikipedia API](https://www.youtube.com/redirect?q=https%3A%2F%2Fwww.mediawiki.org%2Fwiki%2FAPI%3AMain_page&redir_token=QUFFLUhqbXZzVmZibUdlRFpNWEVSYWoyZVVfemNMRzR5UXxBQ3Jtc0tsaEVZMUp0WS1PYkNwUkFkcUVpeERHN0FuZzdOUXlheGRkNmY2VTVsV3hTYjFjZ0FCQmdNUVVoeGhIbmN4a3VnbGRKUGJOelFSYTVNcUJCMEFVQVFSQy1OZnVpTzdKQXd3Y0M1bWFEV0oxYmNXOHhubw%3D%3D&event=video_description&v=RPz75gcHj18) for crawling random topics on wikipedia...[Tutorial](https://www.youtube.com/redirect?q=https%3A%2F%2Fwww.mediawiki.org%2Fwiki%2FAPI%3AMain_page&redir_token=QUFFLUhqbXZzVmZibUdlRFpNWEVSYWoyZVVfemNMRzR5UXxBQ3Jtc0tsaEVZMUp0WS1PYkNwUkFkcUVpeERHN0FuZzdOUXlheGRkNmY2VTVsV3hTYjFjZ0FCQmdNUVVoeGhIbmN4a3VnbGRKUGJOelFSYTVNcUJCMEFVQVFSQy1OZnVpTzdKQXd3Y0M1bWFEV0oxYmNXOHhubw%3D%3D&event=video_description&v=RPz75gcHj18)
 * [Wordnik API](https://developer.wordnik.com/#signUpForm) for pulling words, definitions, likewords etc...[Tutorial](https://www.youtube.com/watch?v=YsgdUaOrFnQ&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r&index=8) 
-* [Metaweather API](https://p5js.org/examples/hello-p5-weather.html) gives you access to the weather….[Tutorial](https://p5js.org/examples/hello-p5-weather.html)
+
 
 ***
 ## Lab 6 (10/1/21): Mapping Generative/Procedural Processes onto Images
@@ -78,14 +85,34 @@ In conceptualizing the algorithm's design that mimics Franzen's linework, Hoff n
 
 ----------
 
-INTERACTIVE EXAMPLES 
+**INTERACTIVE EXAMPLES** 
 
 Remember, completion of this project requires a user's input. Applying a generative model that you find on the web is great, but you'll need to think about how a user input might map onto certain parts of whichever model you choose. 
 
-[Panoramical](http://www.panoramic.al/) is an interactive game that allows users to engage with the audio and visuals of the game through multiple inputs. It is a really complex example, but still gives us inspiration on user input possibilities. See this [video](https://www.youtube.com/watch?v=ym5ybqkCVX8) describing the gameplay. 
+[Panoramical](http://www.panoramic.al/) is an interactive game that allows users to engage with the audio and visuals of the game through multiple inputs. It is a really complex example, but still gives us inspiration on user input possibilities. See this [video](https://www.youtube.com/watch?v=ym5ybqkCVX8) describing the gameplay. Think about the types of input described in the gameplay video. 
 
-![](http://kevinw.github.io/pano/vid/grow1.mp4)
+![](http://kevinw.github.io/pano/img/media/PANORAMICAL_2015-08-20_16-01-49.gif) ![](http://kevinw.github.io/pano/img/media/PANORAMICAL_2015-08-20_15-57-26.gif) 
 
+-----------
+
+The Chromata generative art tool by [Michael Bromley](https://www.michaelbromley.co.uk/project/) is "a small tool written in JavaScript which can turn any image into a unique, animated artwork. Written in ES6 JavaScript, using canvas and canvas blends...Path finders are seeded on a canvas and independently trace their own path through the image, reading the colour data of each pixel and altering their course based on a set of configurable rules." [DEMO](https://www.michaelbromley.co.uk/experiments/chromata/)
+
+![](https://www.michaelbromley.co.uk/media/2015/03/chromata.jpg)
+
+Bromley provides a breakdown of the code and a [quick start guide](https://www.michaelbromley.co.uk/experiments/chromata/) to running the Chromata script and using the Chromata API if you're interested! 
+
+--------
+
+The Weavesilk game made by Yuri Vishnevsky allows users to draw on a canvas that applies a procedural logic to creating mirrored images of what is drawn. See [DEMO](http://weavesilk.com/)
+
+![](https://image.yaksgames.com/v2/game/6/3/3/SFDoF9MZ2jbzZNxW9Lq8NnBJ3Tr07rutoZXlM6qv.jpeg?w=240) ![](https://image.yaksgames.com/v2/game/7/9/3/wmVlOEgec3tzucN0EaRdydUURYcY83vayN07nhOq.png?w=240)
+
+In weavesilk, **user input** is also extended through "Blue Dot Controls" where "seven colors available (red, orange, yellow, green, blue, purple, and light gray)" are offered. These controls allow users to change the colors of lines as they drag the mouse, blending together multiple colors. User input is further described on the weavesilk site: "You can control the symmetry of your design - It offers several options (No Rotational symmetry, 2-fold, 3-fold, 4-fold, 5-fold, 6-fold rotational symmetry). You can turn the "mirror across center" and "spiral towards center" on or off."
+
+Which controls or options will the user have when interacting with your procedural media? Will there be one or several input options? Do users get to determine the final output (i.e. rotation of images, colors etc)
 
 ### Step 2: Exploring New Logics
-play with logics that impact things
+create the activity! 
+
+### Next Lab (7): User-Altered Images Using the [Chromata API](https://www.michaelbromley.co.uk/experiments/chromata/#about) 
+While you're thinking through possible systems, inputs, and outcomes that you would like to engage in your work, know that we'll be further exploring the Chromata API. This exercise walks us through 1) locating a procedural code and applying it to this project, and 2) adding options for user input to control the procedural code we choose. Starter-code will be available at the start of the next lab. 
