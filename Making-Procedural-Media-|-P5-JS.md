@@ -136,7 +136,7 @@ I found this exhibition on the High's website, it's on women photographers. Star
 
 ![](https://high.org/wp-content/uploads/2020/09/2017.300-Muholi_o4.jpg) 
 
-<img src="https://high.org/wp-content/uploads/2020/09/2017.300-Muholi_o4.jpg" alt="alt text" width="500px" height="1000px">
+<img src="https://high.org/wp-content/uploads/2020/09/2017.300-Muholi_o4.jpg" alt="alt text" width="500px" height="500">
 
 
 ### Next Lab (7): User-Altered Images Using the [Chromata API](https://www.michaelbromley.co.uk/experiments/chromata/#about) 
