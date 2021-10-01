@@ -136,6 +136,8 @@ I found this exhibition on the High's website, it's on women photographers. Star
 
 ![](https://high.org/wp-content/uploads/2020/09/2017.300-Muholi_o4.jpg) 
 
+<img src="https://high.org/wp-content/uploads/2020/09/2017.300-Muholi_o4.jpg" alt="alt text" width="100px" height="200px">
+
 
 ### Next Lab (7): User-Altered Images Using the [Chromata API](https://www.michaelbromley.co.uk/experiments/chromata/#about) 
 While you're thinking through possible systems, inputs, and outcomes that you would like to engage in your work, know that we'll be further exploring the Chromata API. This exercise walks us through 1) locating a procedural code and applying it to this project, and 2) adding options for user input to control the procedural code we choose. Starter-code will be available at the start of the next lab. 
