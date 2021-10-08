@@ -47,6 +47,44 @@ _text based_
 * [Wikipedia API](https://www.youtube.com/redirect?q=https%3A%2F%2Fwww.mediawiki.org%2Fwiki%2FAPI%3AMain_page&redir_token=QUFFLUhqbXZzVmZibUdlRFpNWEVSYWoyZVVfemNMRzR5UXxBQ3Jtc0tsaEVZMUp0WS1PYkNwUkFkcUVpeERHN0FuZzdOUXlheGRkNmY2VTVsV3hTYjFjZ0FCQmdNUVVoeGhIbmN4a3VnbGRKUGJOelFSYTVNcUJCMEFVQVFSQy1OZnVpTzdKQXd3Y0M1bWFEV0oxYmNXOHhubw%3D%3D&event=video_description&v=RPz75gcHj18) for crawling random topics on wikipedia...[Tutorial](https://www.youtube.com/redirect?q=https%3A%2F%2Fwww.mediawiki.org%2Fwiki%2FAPI%3AMain_page&redir_token=QUFFLUhqbXZzVmZibUdlRFpNWEVSYWoyZVVfemNMRzR5UXxBQ3Jtc0tsaEVZMUp0WS1PYkNwUkFkcUVpeERHN0FuZzdOUXlheGRkNmY2VTVsV3hTYjFjZ0FCQmdNUVVoeGhIbmN4a3VnbGRKUGJOelFSYTVNcUJCMEFVQVFSQy1OZnVpTzdKQXd3Y0M1bWFEV0oxYmNXOHhubw%3D%3D&event=video_description&v=RPz75gcHj18)
 * [Wordnik API](https://developer.wordnik.com/#signUpForm) for pulling words, definitions, likewords etc...[Tutorial](https://www.youtube.com/watch?v=YsgdUaOrFnQ&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r&index=8) 
 
+***
+## Lab 7 (10/7/21): Bringing to Life Through Sound
+In this lab, we'll be playing with sound for a different take on the theme of bringing images to life. Project 2 requires that we take an image from the High Museum to bring to life through some procedural process. We can extend the experience of this by engaging sound in two ways: 1) playing pre-recorded sounds at various points in the procedural process (simple) and 2) using sound as an input to drive procedural (complex) processes. Today we'll look at both in the following exercises. 
+
+### Mini Exercise 1: Kittens
+
+Navigate to the [starter code](https://editor.p5js.org/keriab/sketches/6L47oZkE-) to begin the exercise. You'll find a sketch that displays a small gallery of images. Next: 
+
+1. On line 16 create a variable called meow
+2. Inside of the preload() function, [load the sound](https://p5js.org/reference/#/p5/loadSound) into meow (the mp3 file is already in the project files)
+3. Challenge: figure out how to only play the meow sound when the kitten image is selected in the gallery (hint: you'll need to know the image index in the imagesArray) 
+
+### Mini Exercise 2: Extending Sound Input 
+
+Now let's change a visual output based on how loud our kitten meows. 
+
+1. Create a variable called mic below the meow variable 
+2. In setup(), create and start an audio input ([example](https://p5js.org/examples/sound-mic-input.html)). These commands allow p5.js to access your device's internal microphone 
+3. In draw(), create a variable called volume and store the microphone's level ([example](https://p5js.org/examples/sound-mic-input.html)). _Note_ that microphone levels range from 0 - 1. You can log the volume variable to the console to get a sense of how the values map to the volume of your voice. 
+4. In draw(), create a condition that checks to see whether the volume is greater than 0.5 . Choose what you'd like the program to do if the condition is true (must be visually visible).
+
+### Mini Exercise 3: Updating Pixels from Sound Input 
+
+**Challenge:** Using the same logic from Exercise 2, update the kitten image pixels with a color found in the image when the volume variable reaches a certain number (remember that it must be between 0 and 1). 
+
+You could create a function called changePixels() that borrows the logic from this example to be called whenever the desired volume is reached. You would need to pass in the kitten image from the imagesArray 
+
+example contents of changePixels()
+img.loadPixels();
+
+for (var y = 0; y < img.height; y++) {
+    for (var x = 0; x < img.width; x++) {
+        var c = color(random(255), random(255), random(255));
+        img.set(x, y, c);
+    }
+}
+
+img.updatePixels();
 
 ***
 ## Lab 6 (10/1/21): Mapping Generative/Procedural Processes onto Images
