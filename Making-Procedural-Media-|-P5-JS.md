@@ -72,7 +72,7 @@ Now let's change a visual output based on how loud our kitten meows.
 
 **Challenge:** Using the same logic from Exercise 2, update the kitten image pixels with a color found in the image when the volume variable reaches a certain number (remember that it must be between 0 and 1). 
 
-You could create a function called changePixels() that borrows the logic from this example to be called whenever the desired volume is reached. You would need to pass in the kitten image from the imagesArray 
+You could create a function called changePixels() that borrows the logic from [this example](https://compform.net/pixels/) to be called whenever the desired volume is reached. You would need to pass in the kitten image from the imagesArray 
 
 example contents of changePixels()
 img.loadPixels();
