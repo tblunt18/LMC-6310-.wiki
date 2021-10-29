@@ -50,7 +50,7 @@ Lab 9 walks through lessons 0-5 of the [starter kit booklet](http://www.myqueens
 
 Details the process of installing and configuring the Arduino IDE for both Windows and Mac OS X. 
 
-**Lesson 1 on Adding Libraries and Opening Serial Monitor is covered in the next lab (number 10) ** 
+**Lesson 1 on Adding Libraries and Opening Serial Monitor is covered in the next lab (number 10)** 
 
 **Lesson 2: Blink**
 
