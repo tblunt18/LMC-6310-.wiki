@@ -98,7 +98,9 @@ The final board will include the RGB LED that cycles through varying shades of r
 ![](https://github.com/tblunt18/LMC-6310-/blob/master/Arduino/Images/L9_Lesson4_3.GIF)
 
 
-**Lesson 5: Digital Inputs** 
+**Lesson 5 (Technical Exercise): Digital Inputs** 
+
+Try this at home before the next lab session. 
  
 The [digital inputs lesson](http://www.myqueenstown.org/pdf/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2017.7.9.pdf#page=56) uses push buttons with digital inputs to turn an LED on and off. Pressing the button will turn the LED on, and pressing the other buttons will turn it off. A [video tutorial](https://www.youtube.com/watch?v=rbeHQ80dux8) is also accessible. 
 
